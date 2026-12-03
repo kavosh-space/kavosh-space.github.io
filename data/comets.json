@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02T01:45:20Z",
+  "fetched_at": "2026-12-03T06:41:15Z",
   "location": {
     "name": "Crni Vrh",
     "lat": 45.945905,
@@ -7,9 +7,9 @@
     "tz": "Europe/Ljubljana"
   },
   "moon_events": {
-    "Set": "2026-12-02 12:52 CET",
-    "Rise": "2026-12-03 01:38 CET",
-    "Moon phase": 31.8
+    "Set": "2026-12-03 13:10 CET",
+    "Rise": "2026-12-04 02:48 CET",
+    "Moon phase": 22.7
   },
   "comets": [
     {
@@ -18,13 +18,13 @@
       "fullname": "107P/Wilson-Harrington",
       "mpc_name": "0107P",
       "magnitude": 8.8,
-      "constellation": "Capricornus",
-      "best_time": "2026-12-02 17:32",
-      "best_alt": 26.4,
-      "rise_time": "2026-12-02 17:32",
-      "set_time": "2026-12-02 21:09",
+      "constellation": "Aquarius",
+      "best_time": "2026-12-03 17:32",
+      "best_alt": 26.8,
+      "rise_time": "2026-12-03 17:32",
+      "set_time": "2026-12-03 21:12",
       "sun_elongation": 61.0,
-      "moon_elongation": 133.0,
+      "moon_elongation": 122.0,
       "trend": "steady"
     },
     {
@@ -32,14 +32,14 @@
       "name": "161P",
       "fullname": "161P/Hartley-IRAS",
       "mpc_name": "0161P",
-      "magnitude": 12.3,
+      "magnitude": 12.2,
       "constellation": "Sagitta",
-      "best_time": "2026-12-02 17:32",
-      "best_alt": 45.3,
-      "rise_time": "2026-12-02 17:32",
-      "set_time": "2026-12-02 22:05",
-      "sun_elongation": 58.0,
-      "moon_elongation": 111.0,
+      "best_time": "2026-12-03 17:32",
+      "best_alt": 44.7,
+      "rise_time": "2026-12-03 17:32",
+      "set_time": "2026-12-03 22:02",
+      "sun_elongation": 57.0,
+      "moon_elongation": 103.0,
       "trend": "fade"
     },
     {
@@ -49,27 +49,12 @@
       "mpc_name": "CK26A020",
       "magnitude": 12.6,
       "constellation": "Pegasus",
-      "best_time": "2026-12-02 17:32",
-      "best_alt": 75.4,
-      "rise_time": "2026-12-02 17:32",
-      "set_time": "2026-12-03 01:53",
-      "sun_elongation": 93.0,
-      "moon_elongation": 140.0,
-      "trend": "steady"
-    },
-    {
-      "type": "P",
-      "name": "29P",
-      "fullname": "29P/Schwassmann-Wachmann",
-      "mpc_name": "0029P",
-      "magnitude": 12.6,
-      "constellation": "Corvus",
-      "best_time": "2026-12-03 06:13",
-      "best_alt": 27.0,
-      "rise_time": "2026-12-03 02:49",
-      "set_time": "2026-12-03 06:13",
-      "sun_elongation": 56.0,
-      "moon_elongation": 10.0,
+      "best_time": "2026-12-03 17:32",
+      "best_alt": 74.6,
+      "rise_time": "2026-12-03 17:32",
+      "set_time": "2026-12-04 01:47",
+      "sun_elongation": 92.0,
+      "moon_elongation": 137.0,
       "trend": "steady"
     },
     {
@@ -79,13 +64,13 @@
       "mpc_name": "CK24T050",
       "magnitude": 12.9,
       "constellation": "Lepus",
-      "best_time": "2026-12-03 00:44",
-      "best_alt": 32.3,
-      "rise_time": "2026-12-02 19:32",
-      "set_time": "2026-12-03 06:13",
+      "best_time": "2026-12-04 00:40",
+      "best_alt": 32.4,
+      "rise_time": "2026-12-03 19:27",
+      "set_time": "2026-12-04 06:14",
       "sun_elongation": 144.0,
-      "moon_elongation": 98.0,
-      "trend": "bright"
+      "moon_elongation": 108.0,
+      "trend": "steady"
     },
     {
       "type": "P",
@@ -94,12 +79,12 @@
       "mpc_name": "0010P",
       "magnitude": 13.9,
       "constellation": "Cetus",
-      "best_time": "2026-12-02 19:25",
-      "best_alt": 27.0,
-      "rise_time": "2026-12-02 17:32",
-      "set_time": "2026-12-03 00:14",
-      "sun_elongation": 104.0,
-      "moon_elongation": 160.0,
+      "best_time": "2026-12-03 19:22",
+      "best_alt": 27.3,
+      "rise_time": "2026-12-03 17:32",
+      "set_time": "2026-12-04 00:13",
+      "sun_elongation": 103.0,
+      "moon_elongation": 153.0,
       "trend": "fade"
     },
     {
@@ -109,12 +94,12 @@
       "mpc_name": "CK24J030",
       "magnitude": 14.1,
       "constellation": "Lyra",
-      "best_time": "2026-12-02 17:32",
-      "best_alt": 55.7,
-      "rise_time": "2026-12-02 17:32",
-      "set_time": "2026-12-03 00:58",
+      "best_time": "2026-12-03 17:32",
+      "best_alt": 55.3,
+      "rise_time": "2026-12-03 17:32",
+      "set_time": "2026-12-04 00:57",
       "sun_elongation": 72.0,
-      "moon_elongation": 106.0,
+      "moon_elongation": 101.0,
       "trend": "steady"
     },
     {
@@ -124,28 +109,28 @@
       "mpc_name": "PK26T010",
       "magnitude": 14.6,
       "constellation": "Aquila",
-      "best_time": "2026-12-02 17:32",
-      "best_alt": 31.6,
-      "rise_time": "2026-12-02 17:32",
-      "set_time": "2026-12-02 21:06",
-      "sun_elongation": 54.0,
-      "moon_elongation": 125.0,
-      "trend": "steady"
+      "best_time": "2026-12-03 17:32",
+      "best_alt": 31.4,
+      "rise_time": "2026-12-03 17:32",
+      "set_time": "2026-12-03 21:04",
+      "sun_elongation": 53.0,
+      "moon_elongation": 113.0,
+      "trend": "fade"
     },
     {
       "type": "P",
       "name": "78P",
       "fullname": "78P/Gehrels",
       "mpc_name": "0078P",
-      "magnitude": 14.9,
+      "magnitude": 14.8,
       "constellation": "Cancer",
-      "best_time": "2026-12-03 03:27",
+      "best_time": "2026-12-04 03:23",
       "best_alt": 55.2,
-      "rise_time": "2026-12-02 20:38",
-      "set_time": "2026-12-03 06:13",
-      "sun_elongation": 128.0,
-      "moon_elongation": 61.0,
-      "trend": "steady"
+      "rise_time": "2026-12-03 20:34",
+      "set_time": "2026-12-04 06:14",
+      "sun_elongation": 129.0,
+      "moon_elongation": 74.0,
+      "trend": "fade"
     }
   ],
   "source": {
