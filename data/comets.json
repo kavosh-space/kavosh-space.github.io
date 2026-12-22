@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T00:13:49Z",
+  "fetched_at": "2026-12-22T13:43:49Z",
   "location": {
     "name": "Crni Vrh",
     "lat": 45.945905,
@@ -32,7 +32,7 @@
       "name": "2P",
       "fullname": "2P/Encke",
       "mpc_name": "0002P",
-      "magnitude": 11.1,
+      "magnitude": 11.4,
       "constellation": "Pegasus",
       "best_time": "2026-12-22 17:35",
       "best_alt": 46.5,
@@ -107,7 +107,7 @@
       "name": "10P",
       "fullname": "10P/Tempel",
       "mpc_name": "0010P",
-      "magnitude": 13.9,
+      "magnitude": 13.8,
       "constellation": "Cetus",
       "best_time": "2026-12-22 18:35",
       "best_alt": 32.6,
