@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T12:53:55Z",
+  "fetched_at": "2026-12-27T21:59:04Z",
   "location": {
     "name": "Crni Vrh",
     "lat": 45.945905,
@@ -12,21 +12,6 @@
     "Moon phase": 78.8
   },
   "comets": [
-    {
-      "type": "P",
-      "name": "107P",
-      "fullname": "107P/Wilson-Harrington",
-      "mpc_name": "0107P",
-      "magnitude": 9.1,
-      "constellation": "Aquarius",
-      "best_time": "2026-12-27 17:39",
-      "best_alt": 38.3,
-      "rise_time": "2026-12-27 17:39",
-      "set_time": "2026-12-27 22:25",
-      "sun_elongation": 69.0,
-      "moon_elongation": 163.0,
-      "trend": "fade"
-    },
     {
       "type": "P",
       "name": "161P",
